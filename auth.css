@@ -1,0 +1,91 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+}
+
+.auth-container{
+  display:flex;
+  min-height:100vh;
+}
+
+.logo{
+  font-size:32px;
+  font-weight:bold;
+}
+
+.green{
+  color:#39c47a;
+}
+
+.blue{
+  color:#1d2c8c;
+}
+
+.auth-form{
+  width:40%;
+  padding:80px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.auth-image{
+  width:60%;
+  background:
+  url('../assets/images/farm.jpg')
+  center/cover;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+input{
+  padding:16px;
+  border:1px solid #ccc;
+}
+
+button{
+  background:#39c47a;
+  border:none;
+  color:white;
+  padding:16px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.error{
+  color:red;
+  font-size:14px;
+  margin-top:-10px;
+  margin-bottom:10px;
+}
+
+input.invalid{
+  border:1px solid red;
+}
+
+input.valid{
+  border:1px solid #39c47a;
+}
+
+.password-wrapper{
+  position:relative;
+  width:100%;
+}
+
+.password-wrapper input{
+  width:100%;
+}
+
+.toggle-password{
+  position:absolute;
+  right:15px;
+  top:50%;
+  transform:translateY(-50%);
+  cursor:pointer;
+  user-select:none;
+  font-size:18px;
+}
